@@ -1,0 +1,22 @@
+{
+  "name": "framer-newsbook-importer",
+  "version": "1.0.0",
+  "description": "Import blog posts from JSON into Framer CMS for Newsbook template",
+  "main": "dist/main.js",
+  "scripts": {
+    "dev": "framer-plugin dev",
+    "build": "framer-plugin build",
+    "build:standalone": "tsc && node scripts/bundle.js",
+    "prebuild": "npm install"
+  },
+  "devDependencies": {
+    "@types/react": "^18",
+    "framer-plugin": "^0.3.1",
+    "typescript": "^5.0.0",
+    "esbuild": "^0.19.0"
+  },
+  "framer": {
+    "id": "newsbook-blog-importer",
+    "displayName": "Newsbook Blog Importer"
+  }
+}
